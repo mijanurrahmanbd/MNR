@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>মিজানুর রহমান | Mijanur Rahman — পোর্টফোলিও</title>
+<meta name="description" content="মিজানুর রহমান — সৌদি কোম্পানি গঠন বিশেষজ্ঞ (MISA লাইসেন্স ও CR), হাফেজে কুরআন এবং MNR Faith & Facts-এর প্রতিষ্ঠাতা।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Noto+Serif+Bengali:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#101736; --navy2:#1b2350; --purple:#6d4bd8; --purple2:#9a7bff;
+  --gold:#e8b64c; --gold2:#f6d488; --cream:#fbf7ee; --ink:#1c1e2e;
+  --muted:#5b5f78; --card:#ffffff; --line:#e7e1d3; --radius:20px;
+  --shadow:0 18px 45px rgba(16,23,54,.14);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Hind Siliguri',system-ui,sans-serif;background:var(--cream);color:var(--ink);line-height:1.75}
+h1,h2,h3{font-family:'Noto Serif Bengali','Hind Siliguri',serif;line-height:1.3}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(16,23,54,.92);backdrop-filter:blur(10px);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:1.05rem}
+.mark{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;letter-spacing:.5px;
+  background:linear-gradient(135deg,var(--purple),var(--navy2));border:1.5px solid var(--gold);color:var(--gold2)}
+.nav nav{display:flex;gap:22px;font-size:.98rem}
+.nav nav a{opacity:.88}.nav nav a:hover{opacity:1;color:var(--gold2)}
+@media(max-width:720px){.nav nav{display:none}}
+/* hero */
+.hero{background:radial-gradient(900px 480px at 85% -10%,rgba(109,75,216,.55),transparent 60%),
+  radial-gradient(700px 420px at -10% 110%,rgba(232,182,76,.28),transparent 60%),
+  linear-gradient(150deg,var(--navy) 0%,var(--navy2) 62%,#2a2060 100%);color:#fff;padding:84px 0 76px}
+.eyebrow{display:inline-block;padding:5px 16px;border:1px solid rgba(232,182,76,.65);border-radius:999px;
+  color:var(--gold2);font-size:.92rem;margin-bottom:20px;background:rgba(232,182,76,.08)}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);font-weight:800}
+.hero h1 .gold{color:var(--gold)}
+.hero .en{font-family:'Hind Siliguri',sans-serif;font-size:1.05rem;letter-spacing:3px;text-transform:uppercase;color:#c9cdf5;margin-top:6px}
+.hero p.lead{max-width:680px;margin-top:20px;font-size:1.16rem;color:#e6e8fb}
+.cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{display:inline-block;padding:12px 28px;border-radius:999px;font-weight:600;transition:.2s}
+.btn-gold{background:linear-gradient(135deg,var(--gold),#d99a2b);color:#241a04}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,182,76,.35)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:52px}
+.stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius);padding:20px}
+.stat b{display:block;font-size:1.5rem;color:var(--gold2);font-family:'Noto Serif Bengali',serif}
+.stat span{font-size:.95rem;color:#d5d8f5}
+/* sections */
+section{padding:78px 0 10px}
+.sec-head{margin-bottom:34px}
+.sec-head .tag{color:var(--purple);font-weight:700;letter-spacing:1px;font-size:.92rem}
+.sec-head h2{font-size:clamp(1.7rem,3.6vw,2.4rem);margin-top:4px}
+.sec-head h2::after{content:"";display:block;width:72px;height:4px;border-radius:4px;margin-top:12px;
+  background:linear-gradient(90deg,var(--gold),var(--purple))}
+.about-grid{display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+@media(max-width:860px){.about-grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:30px;box-shadow:var(--shadow)}
+.card p+p{margin-top:14px}
+.facts{list-style:none}
+.facts li{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.facts li:last-child{border-bottom:none}
+.facts b{color:var(--navy);white-space:nowrap}
+.facts span{text-align:right;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.skill .icon{width:54px;height:54px;border-radius:16px;display:grid;place-items:center;font-size:1.55rem;margin-bottom:16px;
+  background:linear-gradient(135deg,rgba(109,75,216,.14),rgba(232,182,76,.2));border:1px solid var(--line)}
+.skill h3{font-size:1.22rem;margin-bottom:8px}
+.skill p{color:var(--muted);font-size:.99rem}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}
+.chip{font-size:.86rem;padding:4px 13px;border-radius:999px;background:#f1ebff;color:#4a32a3;border:1px solid #ddd0ff}
+/* timeline */
+.timeline{position:relative;margin-left:10px;padding-left:34px;border-left:3px solid #e3d9c2}
+.t-item{position:relative;padding-bottom:34px}
+.t-item::before{content:"";position:absolute;left:-45px;top:7px;width:19px;height:19px;border-radius:50%;
+  background:var(--gold);border:4px solid var(--cream);box-shadow:0 0 0 2px var(--gold)}
+.t-item .when{color:var(--purple);font-weight:700;font-size:.93rem}
+.t-item h3{font-size:1.28rem;margin:2px 0 6px}
+.t-item p{color:var(--muted);max-width:760px}
+/* projects */
+.project{overflow:hidden;padding:0;display:flex;flex-direction:column}
+.project .top{padding:30px 30px 22px;color:#fff}
+.project .top .k{font-size:.88rem;letter-spacing:1px;opacity:.85}
+.project .top h3{font-size:1.5rem;margin-top:4px}
+.p1 .top{background:linear-gradient(135deg,var(--navy),var(--purple))}
+.p2 .top{background:linear-gradient(135deg,#4a1230,#8a2b5c)}
+.p3 .top{background:linear-gradient(135deg,#2a2060,#101736)}
+.project .body{padding:24px 30px 30px;color:var(--muted);flex:1}
+.project .links{padding:0 30px 28px;display:flex;flex-wrap:wrap;gap:10px}
+.pill{font-size:.9rem;font-weight:600;padding:7px 16px;border-radius:999px;border:1.5px solid var(--purple);color:var(--purple)}
+.pill:hover{background:var(--purple);color:#fff}
+/* contact */
+.contact{background:linear-gradient(150deg,var(--navy),#2a2060);color:#fff;border-radius:28px;
+  padding:52px 40px;text-align:center;margin:70px 0 80px;box-shadow:var(--shadow)}
+.contact h2{font-size:clamp(1.7rem,3.6vw,2.3rem)}
+.contact p{color:#dfe2fb;max-width:620px;margin:14px auto 28px}
+footer{background:var(--navy);color:#b9bde0;padding:30px 0;text-align:center;font-size:.94rem}
+footer .gold{color:var(--gold2)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark">MR</span> মিজানুর রহমান</a>
+    <nav>
+      <a href="#about">পরিচিতি</a>
+      <a href="#skills">দক্ষতা</a>
+      <a href="#journey">যাত্রা</a>
+      <a href="#projects">প্রজেক্ট</a>
+      <a href="#contact">যোগাযোগ</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">আসসালামু আলাইকুম, আমার পোর্টফোলিওতে স্বাগতম</span>
+    <h1>আমি <span class="gold">মিজানুর রহমান</span></h1>
+    <div class="en">Mijanur Rahman</div>
+    <p class="lead">সৌদি আরবে কোম্পানি গঠনের বিশেষজ্ঞ — MISA ইনভেস্টমেন্ট লাইসেন্স ও
+      কমার্শিয়াল রেজিস্ট্রেশন (CR) নিয়ে কাজ করি। পাশাপাশি আমি হাফেজে কুরআন এবং
+      বাংলা এক্সপ্লেইনার কনটেন্ট প্ল্যাটফর্ম <b>MNR Faith &amp; Facts</b>-এর প্রতিষ্ঠাতা।</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#projects">আমার কাজ দেখুন</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/mijanur-rahman-656762444/" target="_blank" rel="noopener">LinkedIn প্রোফাইল</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>MISA + CR</b><span>সৌদি কোম্পানি গঠনে বিশেষজ্ঞতা</span></div>
+      <div class="stat"><b>হাফেজে কুরআন</b><span>দ্বীনি শিক্ষা ও খিদমত</span></div>
+      <div class="stat"><b>MNR</b><span>Faith &amp; Facts ও MNR Arts-এর প্রতিষ্ঠাতা</span></div>
+      <div class="stat"><b>ভোলা, বাংলাদেশ</b><span>শিকড় এখানেই, কাজ সীমানা ছাড়িয়ে</span></div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">পরিচিতি</span><h2>আমার সম্পর্কে</h2></div>
+    <div class="about-grid">
+      <div class="card reveal">
+        <p>আমি মিজানুর রহমান। ২০২৬ সালের জুন থেকে <b>Invesecurity</b>-তে সৌদি কোম্পানি
+          গঠন বিশেষজ্ঞ হিসেবে কাজ করছি — উদ্যোক্তাদের MISA ইনভেস্টমেন্ট লাইসেন্স ও
+          কমার্শিয়াল রেজিস্ট্রেশন (CR) পেতে সহায়তা করি, যাতে তারা সৌদি আরবে বৈধভাবে
+          ব্যবসা শুরু করতে পারেন।</p>
+        <p>পেশার পাশাপাশি আমি পড়াশোনা চালিয়ে যাচ্ছি — টঙ্গী সরকারি কলেজে অনার্স এবং
+          ঢাকার মাদরাসা-ই-আলিয়ায় ফাজিল দ্বিতীয় বর্ষে। আমি হাফেজে কুরআন; দ্বীনি শিক্ষা
+          আমার জীবনের ভিত্তি।</p>
+        <p>আর অবসরে আমি বানাই বাংলা এক্সপ্লেইনার ভিডিও — ইতিহাস, চলতি ঘটনা আর ভাইরাল
+          দাবির সত্য যাচাই, সহজ বাংলায়, প্রমাণসহ। সেটাই <b>MNR Faith &amp; Facts</b>:
+          “ঈমান ও তথ্যের আলোকে সত্যের খোঁজ।”</p>
+      </div>
+      <div class="card reveal">
+        <ul class="facts">
+          <li><b>নাম</b><span>মিজানুর রহমান</span></li>
+          <li><b>পেশা</b><span>সৌদি কোম্পানি গঠন বিশেষজ্ঞ</span></li>
+          <li><b>কর্মস্থল</b><span>Invesecurity (জুন ২০২৬–বর্তমান)</span></li>
+          <li><b>শিক্ষা</b><span>অনার্স, টঙ্গী সরকারি কলেজ</span></li>
+          <li><b>দ্বীনি শিক্ষা</b><span>ফাজিল ২য় বর্ষ, মাদরাসা-ই-আলিয়া, ঢাকা</span></li>
+          <li><b>বিশেষ পরিচয়</b><span>হাফেজে কুরআন</span></li>
+          <li><b>বাসস্থান</b><span>ভোলা, বাংলাদেশ</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">দক্ষতা</span><h2>যেসব কাজে আমি দক্ষ</h2></div>
+    <div class="grid">
+      <div class="card skill reveal">
+        <div class="icon">🏢</div>
+        <h3>সৌদি কোম্পানি গঠন</h3>
+        <p>MISA ইনভেস্টমেন্ট লাইসেন্স, কমার্শিয়াল রেজিস্ট্রেশন (CR) ও কোম্পানি
+          সেটআপের পুরো প্রক্রিয়ায় গাইডলাইন ও সহায়তা।</p>
+        <div class="chips"><span class="chip">MISA License</span><span class="chip">CR</span><span class="chip">Invest Saudi</span></div>
+      </div>
+      <div class="card skill reveal">
+        <div class="icon">🎬</div>
+        <h3>ভিডিও কনটেন্ট তৈরি</h3>
+        <p>বাংলা এক্সপ্লেইনার ভিডিওর স্ক্রিপ্ট, ভয়েসওভার, এডিটিং ও মোশন গ্রাফিক্স —
+          গবেষণা থেকে প্রকাশ পর্যন্ত পুরো প্রক্রিয়া।</p>
+        <div class="chips"><span class="chip">Script</span><span class="chip">Editing</span><span class="chip">Motion Graphics</span></div>
+      </div>
+      <div class="card skill reveal">
+        <div class="icon">🔎</div>
+        <h3>গবেষণা ও সত্য যাচাই</h3>
+        <p>ইতিহাস ও চলতি ঘটনার তথ্য যাচাই করে সহজ বাংলায় উপস্থাপন — গুজব নয়,
+          প্রমাণভিত্তিক ব্যাখ্যা।</p>
+        <div class="chips"><span class="chip">Fact-check</span><span class="chip">Research</span><span class="chip">Explainer</span></div>
+      </div>
+      <div class="card skill reveal">
+        <div class="icon">📖</div>
+        <h3>দ্বীনি শিক্ষা</h3>
+        <p>হাফেজে কুরআন হিসেবে কুরআন শিক্ষা ও ইসলামি জ্ঞান ছড়িয়ে দেওয়ার খিদমতে
+          নিয়োজিত।</p>
+        <div class="chips"><span class="chip">হিফজ</span><span class="chip">ইসলামি শিক্ষা</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="journey">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">যাত্রা</span><h2>শিক্ষা ও কর্মজীবন</h2></div>
+    <div class="timeline">
+      <div class="t-item reveal">
+        <span class="when">জুন ২০২৬ – বর্তমান</span>
+        <h3>সৌদি কোম্পানি গঠন বিশেষজ্ঞ — Invesecurity</h3>
+        <p>MISA ইনভেস্টমেন্ট লাইসেন্স ও CR-এর মাধ্যমে উদ্যোক্তাদের সৌদি আরবে
+          কোম্পানি খুলতে সহায়তা করছি।</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="when">বর্তমানে অধ্যয়নরত</span>
+        <h3>অনার্স — টঙ্গী সরকারি কলেজ</h3>
+        <p>পেশার পাশাপাশি উচ্চশিক্ষা চালিয়ে যাচ্ছি।</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="when">বর্তমানে অধ্যয়নরত</span>
+        <h3>ফাজিল ২য় বর্ষ — মাদরাসা-ই-আলিয়া, ঢাকা</h3>
+        <p>দ্বীনি শিক্ষার ধারাবাহিকতায় ফাজিল পর্যায়ে পড়ছি; আমি হাফেজে কুরআন।</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="when">ডিসেম্বর ২০২৬</span>
+        <h3>MNR Faith &amp; Facts ও MNR Arts প্রতিষ্ঠা</h3>
+        <p>বাংলা এক্সপ্লেইনার কনটেন্টের জন্য MNR Faith &amp; Facts এবং গান ও
+          শর্ট ফিল্মের জন্য আলাদা প্ল্যাটফর্ম MNR Arts চালু করেছি।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">প্রজেক্ট</span><h2>আমার উদ্যোগ</h2></div>
+    <div class="grid">
+      <div class="card project p1 reveal">
+        <div class="top"><span class="k">এক্সপ্লেইনার মিডিয়া</span><h3>MNR Faith &amp; Facts</h3></div>
+        <div class="body">ঈমান ও তথ্যের আলোকে সত্যের খোঁজ। ইতিহাস, চলতি ঘটনা আর
+          ভাইরাল দাবির সত্য যাচাই — সহজ বাংলায়, প্রমাণসহ।</div>
+        <div class="links">
+          <a class="pill" href="https://www.youtube.com/@MNRFaithFacts" target="_blank" rel="noopener">YouTube</a>
+          <a class="pill" href="https://www.facebook.com/profile.php?id=61597422367207" target="_blank" rel="noopener">Facebook</a>
+          <a class="pill" href="https://www.instagram.com/mnrfaithfacts/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <div class="card project p2 reveal">
+        <div class="top"><span class="k">গান ও শর্ট ফিল্ম</span><h3>MNR Arts</h3></div>
+        <div class="body">বাংলা গান, শর্ট ফিল্ম আর গল্পের আলাদা ঠিকানা — সুর আর
+          ছবিতে বাংলাদেশের কথা।</div>
+        <div class="links">
+          <a class="pill" href="https://www.youtube.com/@MNRArtsBD" target="_blank" rel="noopener">YouTube</a>
+          <a class="pill" href="https://www.facebook.com/profile.php?id=61597453538067" target="_blank" rel="noopener">Facebook</a>
+          <a class="pill" href="https://www.instagram.com/mnrartsbd/" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+      <div class="card project p3 reveal">
+        <div class="top"><span class="k">পেশাগত কাজ</span><h3>Invesecurity</h3></div>
+        <div class="body">সৌদি আরবে ব্যবসা শুরু করতে চাওয়া উদ্যোক্তাদের জন্য
+          MISA লাইসেন্স ও CR-সহ কোম্পানি গঠনের সম্পূর্ণ সহায়তা।</div>
+        <div class="links">
+          <a class="pill" href="https://www.linkedin.com/in/mijanur-rahman-656762444/" target="_blank" rel="noopener">LinkedIn-এ যোগাযোগ</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact reveal" id="contact">
+      <h2>যোগাযোগ করুন</h2>
+      <p>সৌদি কোম্পানি গঠন, কনটেন্ট সহযোগিতা বা যেকোনো প্রয়োজনে LinkedIn-এ
+        মেসেজ করুন — ইনশাআল্লাহ উত্তর দেব।</p>
+      <a class="btn btn-gold" href="https://www.linkedin.com/in/mijanur-rahman-656762444/" target="_blank" rel="noopener">LinkedIn-এ মেসেজ পাঠান</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">© <span id="year"></span> <span class="gold">মিজানুর রহমান</span> · MNR — মানবতা, ন্যায়, রহমত</div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+}), { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
