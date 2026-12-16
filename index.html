@@ -176,6 +176,16 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
 .photo-badge{position:absolute;top:16px;left:16px;background:linear-gradient(135deg,var(--gold),#d99a2b);color:#241a04;font-weight:800;font-size:.85rem;padding:7px 14px;border-radius:999px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
 .photo-caption{text-align:left}.photo-caption span{display:block;color:#d5d8f5;font-size:.86rem}
 .card,.step,.project{transition:transform .25s ease,box-shadow .25s ease}.card:hover,.step:hover,.project:hover{transform:translateY(-4px)}
+/* Meeting booking */
+.field textarea{width:100%;min-height:48px;border-radius:12px;border:1px solid rgba(255,255,255,.35);padding:11px 13px;font:inherit;background:#fff;color:var(--ink);resize:vertical}
+.meeting-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:22px 0}
+.meeting-step{background:rgba(255,255,255,.07);border:1px solid rgba(232,182,76,.4);border-radius:16px;padding:18px}
+.meeting-step b{color:var(--gold2);display:block;margin-bottom:6px}
+.meeting-step p{color:#dfe2fb;margin:0;font-size:.96rem}
+.meeting-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.meeting-actions .btn{margin-top:0}
+#meetingMsg{margin-top:14px;font-weight:700;color:var(--gold2);min-height:1.4em}
+.field .hint{display:block;color:#c9cdf5;font-size:.85rem;margin-top:5px}
 </style>
 </head>
 <body>
@@ -192,7 +202,8 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
       <a href="#about"><span class="nav-num">০৫</span>পরিচিতি<small>About</small></a>
       <a href="#journey"><span class="nav-num">০৬</span>যাত্রা<small>Journey</small></a>
       <a href="#faq"><span class="nav-num">০৭</span>জিজ্ঞাসা<small>FAQ</small></a>
-      <a href="#contact"><span class="nav-num">০৮</span>যোগাযোগ<small>Contact</small></a>
+      <a href="#meeting"><span class="nav-num">০৮</span>মিটিং<small>Meeting</small></a>
+      <a href="#contact"><span class="nav-num">০৯</span>যোগাযোগ<small>Contact</small></a>
     </nav>
   </div>
 </header>
@@ -215,7 +226,8 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
         <a href="#services">Digital Marketing</a>
       </div>
       <div class="cta">
-        <a class="btn btn-gold" href="#contact">যোগাযোগ করুন</a>
+        <a class="btn btn-gold" href="#meeting">মিটিং বুক করুন</a>
+        <a class="btn btn-ghost" href="#contact">যোগাযোগ করুন</a>
         <a class="btn btn-ghost" href="#work">আমার কাজ দেখুন</a>
         <a class="btn btn-ghost" href="cv.html">CV ডাউনলোড</a>
       </div>
@@ -550,8 +562,68 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
       <p>ইতিহাস, চলতি ঘটনা আর ভাইরাল দাবির সত্য যাচাই — সহজ বাংলায়, প্রমাণসহ এক্সপ্লেইনার ভিডিও। গান ও শর্ট ফিল্মের জন্য আলাদা প্ল্যাটফর্ম MNR Arts।</p></details>
     <details class="reveal"><summary>বিদেশি হিসেবে কি ১০০% মালিকানা পাওয়া যায়?</summary>
       <p>এটা ব্যবসায়িক কার্যক্রমের ওপর নির্ভর করে — সব কার্যক্রমে একই নিয়ম নয়। আপনার প্রস্তাবিত কার্যক্রম জানালে কোন কাঠামো প্রযোজ্য হতে পারে, তা আলোচনায় পরিষ্কার করা যাবে।</p></details>
+    <details class="reveal"><summary>আপনার সঙ্গে মিটিং বুক করব কীভাবে?</summary>
+      <p>এই পেজের <a href="#meeting">মিটিং বুকিং অংশে</a> নাম, বিষয়, পছন্দের তারিখ ও সময় দিয়ে অনুরোধ পাঠান — অনুরোধটি সরাসরি আমার WhatsApp-এ পৌঁছাবে। আমি WhatsApp-এ নিশ্চিত করলেই মিটিং চূড়ান্ত হবে। সব সময় বাংলাদেশ সময় (Asia/Dhaka) অনুযায়ী।</p></details>
     <details class="reveal"><summary>CR পাওয়ার পর কী কী করতে হয়?</summary>
       <p>কার্যক্রম অনুযায়ী সরকারি ফাইল, নবায়ন ও কমপ্লায়েন্সের ধাপ থাকে। CR-এর পরের করণীয়গুলো আগেই বুঝিয়ে দেওয়া হয়, যাতে ব্যবসা শুরুতে কোনো ধাপ বাদ না পড়ে।</p></details>
+  </div>
+</section>
+
+
+<section id="meeting">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">Book a Meeting · মিটিং বুকিং</span>
+      <h2>মিটিংয়ের সময় ঠিক করুন</h2>
+      <p>সৌদি কোম্পানি গঠন, Digital Marketing বা কনটেন্ট সহযোগিতা নিয়ে কথা বলতে চাইলে নিচের ফর্মে পছন্দের তারিখ ও সময় জানান। অনুরোধটি সরাসরি আমার WhatsApp-এ পৌঁছাবে — আমি নিশ্চিত করলেই মিটিং চূড়ান্ত।</p></div>
+    <div class="builder reveal" style="margin-top:0">
+      <h3>মিটিং বুকিং অনুরোধ</h3>
+      <p>সব সময় <b>বাংলাদেশ সময় (Asia/Dhaka, GMT+6)</b> অনুযায়ী। ফর্ম পূরণ করে বোতামে চাপ দিলে গোছানো অনুরোধ WhatsApp-এ পাঠাতে পারবেন; চাইলে ইমেইলেও পাঠানো যাবে।</p>
+      <div class="meeting-steps" aria-label="বুকিংয়ের ধাপ">
+        <div class="meeting-step"><b>ধাপ ১ · অনুরোধ পাঠান</b><p>নাম, বিষয় আর পছন্দের তারিখ-সময় বেছে WhatsApp-এ পাঠান।</p></div>
+        <div class="meeting-step"><b>ধাপ ২ · নিশ্চিতকরণ পান</b><p>সময়টি খালি থাকলে আমি WhatsApp-এ নিশ্চিত করব; না হলে কাছাকাছি অন্য সময় জানাব।</p></div>
+        <div class="meeting-step"><b>ধাপ ৩ · মিটিংয়ে যোগ দিন</b><p>নিশ্চিত সময়ে WhatsApp কল / Google Meet / ফোনে কথা হবে, ইনশাআল্লাহ।</p></div>
+      </div>
+      <!-- Direct booking link (Google Calendar / Calendly) বসালে নিচের বোতামটি দেখা যাবে: স্ক্রিপ্টে MEETING_BOOKING_URL সেট করুন -->
+      <p id="directBookingWrap" hidden><a class="btn btn-gold" id="directBooking" href="#" target="_blank" rel="noopener">সরাসরি ক্যালেন্ডারে সময় বুক করুন</a></p>
+      <form id="meetingForm" novalidate>
+        <div class="builder-grid">
+          <div class="field"><label for="mName">আপনার নাম *</label>
+            <input id="mName" type="text" autocomplete="name" placeholder="যেমন: আব্দুল্লাহ আল মামুন" required></div>
+          <div class="field"><label for="mTopic">মিটিংয়ের বিষয় *</label>
+            <select id="mTopic"><option>সৌদি কোম্পানি গঠন (MISA + CR)</option><option>Digital Marketing</option><option>বাংলা কনটেন্ট সহযোগিতা</option><option>MNR Faith &amp; Facts / MNR Arts</option><option>অন্যান্য</option></select></div>
+          <div class="field"><label for="mDate">পছন্দের তারিখ *</label>
+            <input id="mDate" type="date" required></div>
+          <div class="field"><label for="mTime">পছন্দের সময় (বাংলাদেশ সময়) *</label>
+            <select id="mTime">
+              <option value="09:00">সকাল ৯:০০</option><option value="10:00">সকাল ১০:০০</option>
+              <option value="11:00">সকাল ১১:০০</option><option value="12:00">দুপুর ১২:০০</option>
+              <option value="13:00">দুপুর ১:০০</option><option value="14:00">দুপুর ২:০০</option>
+              <option value="15:00">বিকাল ৩:০০</option><option value="16:00">বিকাল ৪:০০</option>
+              <option value="17:00">বিকাল ৫:০০</option><option value="18:00">সন্ধ্যা ৬:০০</option>
+              <option value="19:00" selected>সন্ধ্যা ৭:০০</option><option value="20:00">রাত ৮:০০</option>
+              <option value="21:00">রাত ৯:০০</option>
+            </select></div>
+          <div class="field"><label for="mDuration">মিটিংয়ের দৈর্ঘ্য</label>
+            <select id="mDuration"><option value="30" selected>৩০ মিনিট</option><option value="45">৪৫ মিনিট</option><option value="60">৬০ মিনিট</option></select></div>
+          <div class="field"><label for="mMode">কীভাবে কথা হবে?</label>
+            <select id="mMode"><option>WhatsApp কল</option><option>Google Meet</option><option>সরাসরি ফোন কল</option><option>সশরীরে (আলোচনা সাপেক্ষে)</option></select></div>
+          <div class="field"><label for="mPhone">আপনার WhatsApp / মোবাইল নম্বর *</label>
+            <input id="mPhone" type="tel" autocomplete="tel" placeholder="যেমন: 01XXXXXXXXX" required>
+            <span class="hint">নিশ্চিতকরণ এই নম্বরেই পাঠানো হবে।</span></div>
+          <div class="field"><label for="mEmail">ইমেইল (ঐচ্ছিক)</label>
+            <input id="mEmail" type="email" autocomplete="email" placeholder="you@example.com"></div>
+          <div class="field" style="grid-column:1/-1"><label for="mNote">সংক্ষেপে কী নিয়ে কথা বলতে চান? (ঐচ্ছিক)</label>
+            <textarea id="mNote" rows="3" placeholder="যেমন: সৌদিতে কনস্ট্রাকশন কোম্পানি খুলতে চাই; বাংলাদেশে ট্রেড লাইসেন্স আছে।"></textarea></div>
+        </div>
+        <div class="meeting-actions">
+          <button class="btn btn-gold" id="meetingWhatsApp" type="submit">WhatsApp-এ বুকিং অনুরোধ পাঠান</button>
+          <button class="btn btn-ghost" id="meetingEmail" type="button">ইমেইলে পাঠান</button>
+          <button class="btn btn-ghost" id="meetingCalendar" type="button">আমার ক্যালেন্ডারে যোগ করুন</button>
+        </div>
+        <div id="meetingMsg" aria-live="polite"></div>
+        <p style="color:#dfe2fb;margin-top:6px"><b>খেয়াল করুন:</b> এটি বুকিং <b>অনুরোধ</b> — WhatsApp-এ আমার নিশ্চিতকরণ পেলেই মিটিং চূড়ান্ত হবে। প্রথম মেসেজে পাসওয়ার্ড, OTP বা ব্যাংক তথ্য পাঠাবেন না।</p>
+      </form>
+    </div>
   </div>
 </section>
 
@@ -564,7 +636,8 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
       &nbsp;·&nbsp; <b>ইমেইল:</b> <a href="mailto:isbimijan26@gmail.com">isbimijan26@gmail.com</a></p>
     <p style="font-size:.98rem">সৌদি কোম্পানির বিষয়ে লিখলে সঙ্গে জানাবেন: আপনার নাম ও জেলা, প্রস্তাবিত ব্যবসায়িক কার্যক্রম, বাংলাদেশে ট্রেড লাইসেন্স/কোম্পানি আছে কি না, এবং সৌদিতে পার্টনার বা ইকামার অবস্থা। তাহলে প্রথম উত্তরেই সঠিক দিকনির্দেশনা দেওয়া যাবে।</p>
     <div class="cta">
-      <a class="btn btn-gold" href="https://wa.me/8801791341909" target="_blank" rel="noopener">WhatsApp-এ মেসেজ পাঠান</a>
+      <a class="btn btn-gold" href="#meeting">মিটিং বুক করুন</a>
+      <a class="btn btn-ghost" href="https://wa.me/8801791341909" target="_blank" rel="noopener">WhatsApp-এ মেসেজ পাঠান</a>
       <a class="btn btn-ghost" href="mailto:isbimijan26@gmail.com">ইমেইল পাঠান</a>
       <a class="btn btn-ghost" href="cv.html">CV ডাউনলোড (PDF)</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/mijanur-rahman-656762444/" target="_blank" rel="noopener">LinkedIn</a>
@@ -578,6 +651,7 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
     এই পেজের লিংকগুলোই আমার অফিসিয়াল লিংক — অন্য কোথাও একই নামে কেউ টাকা চাইলে আগে WhatsApp-এ যাচাই করুন।<br>
     © <span id="year"></span> <span class="gold">মিজানুর রহমান</span> · MNR — মানবতা, ন্যায়, রহমত
     <nav aria-label="সোশ্যাল লিংক">
+      <a href="#meeting">মিটিং বুকিং</a>
       <a href="https://wa.me/8801791341909" target="_blank" rel="noopener">WhatsApp</a>
       <a href="mailto:isbimijan26@gmail.com">ইমেইল</a>
       <a href="cv.html">CV</a>
@@ -591,8 +665,8 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
 </footer>
 
 <div class="mobile-bar" aria-label="দ্রুত যোগাযোগ">
-  <a class="primary" href="https://wa.me/8801791341909" target="_blank" rel="noopener">WhatsApp করুন</a>
-  <a class="secondary" href="cv.html">CV ডাউনলোড</a>
+  <a class="primary" href="#meeting">মিটিং বুক করুন</a>
+  <a class="secondary" href="https://wa.me/8801791341909" target="_blank" rel="noopener">WhatsApp করুন</a>
 </div>
 
 <script>
@@ -629,6 +703,76 @@ if ('IntersectionObserver' in window) {
 } else {
   document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
 }
+
+/* Meeting booking (WhatsApp request form; optional direct calendar link) */
+var MEETING_BOOKING_URL = ''; /* Google Calendar / Calendly booking link বসালে সরাসরি বুকিং বোতাম দেখা যাবে */
+if (MEETING_BOOKING_URL) {
+  var db = document.getElementById('directBooking');
+  db.href = MEETING_BOOKING_URL;
+  document.getElementById('directBookingWrap').hidden = false;
+}
+(function () {
+  var form = document.getElementById('meetingForm');
+  if (!form) return;
+  var msg = document.getElementById('meetingMsg');
+  var dateInput = document.getElementById('mDate');
+  var today = new Date();
+  var pad = function (n) { return (n < 10 ? '0' : '') + n; };
+  dateInput.min = today.getFullYear() + '-' + pad(today.getMonth() + 1) + '-' + pad(today.getDate());
+  function val(id) { return document.getElementById(id).value.trim(); }
+  function collect() {
+    var name = val('mName'), phone = val('mPhone'), date = val('mDate'), time = val('mTime');
+    if (!name) { msg.textContent = 'অনুগ্রহ করে আপনার নাম লিখুন।'; document.getElementById('mName').focus(); return null; }
+    if (!date) { msg.textContent = 'অনুগ্রহ করে পছন্দের তারিখ বেছে নিন।'; dateInput.focus(); return null; }
+    if (!phone) { msg.textContent = 'অনুগ্রহ করে আপনার WhatsApp / মোবাইল নম্বর লিখুন।'; document.getElementById('mPhone').focus(); return null; }
+    var parts = date.split('-').map(Number), tp = time.split(':').map(Number);
+    /* Asia/Dhaka = UTC+6 (no DST) */
+    var startUtc = Date.UTC(parts[0], parts[1] - 1, parts[2], tp[0] - 6, tp[1]);
+    if (startUtc <= Date.now()) { msg.textContent = 'এই সময়টি পেরিয়ে গেছে — অনুগ্রহ করে সামনের কোনো তারিখ-সময় বেছে নিন।'; dateInput.focus(); return null; }
+    var duration = Number(val('mDuration')) || 30;
+    var dateLabel = new Date(Date.UTC(parts[0], parts[1] - 1, parts[2]))
+      .toLocaleDateString('bn-BD', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    var timeLabel = document.getElementById('mTime').selectedOptions[0].textContent.trim();
+    return { name: name, phone: phone, email: val('mEmail'), topic: val('mTopic'), note: val('mNote'),
+      mode: val('mMode'), duration: duration, startUtc: startUtc, dateLabel: dateLabel, timeLabel: timeLabel };
+  }
+  function messageText(d) {
+    var lines = ['আসসালামু আলাইকুম, আমি আপনার পোর্টফোলিও থেকে মিটিং বুকিংয়ের অনুরোধ পাঠাচ্ছি।',
+      'নাম: ' + d.name,
+      'বিষয়: ' + d.topic,
+      'পছন্দের তারিখ: ' + d.dateLabel,
+      'পছন্দের সময়: ' + d.timeLabel + ' (বাংলাদেশ সময়)',
+      'দৈর্ঘ্য: ' + d.duration + ' মিনিট',
+      'মাধ্যম: ' + d.mode,
+      'আমার WhatsApp/মোবাইল: ' + d.phone];
+    if (d.email) lines.push('ইমেইল: ' + d.email);
+    if (d.note) lines.push('বিস্তারিত: ' + d.note);
+    lines.push('সময়টি ঠিক থাকলে অনুগ্রহ করে নিশ্চিত করুন। জাযাকাল্লাহু খাইরান।');
+    return lines.join('\n');
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = collect(); if (!d) return;
+    msg.textContent = 'WhatsApp খুলছে — মেসেজটি পাঠালেই অনুরোধ পৌঁছে যাবে, ইনশাআল্লাহ।';
+    window.open('https://wa.me/8801791341909?text=' + encodeURIComponent(messageText(d)), '_blank', 'noopener');
+  });
+  document.getElementById('meetingEmail').addEventListener('click', function () {
+    var d = collect(); if (!d) return;
+    var subject = 'মিটিং বুকিং অনুরোধ — ' + d.topic + ' (' + d.dateLabel + ', ' + d.timeLabel + ')';
+    msg.textContent = 'ইমেইল অ্যাপ খুলছে — পাঠালেই অনুরোধ পৌঁছে যাবে, ইনশাআল্লাহ।';
+    window.location.href = 'mailto:isbimijan26@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(messageText(d));
+  });
+  document.getElementById('meetingCalendar').addEventListener('click', function () {
+    var d = collect(); if (!d) return;
+    var fmt = function (t) { var x = new Date(t); return x.getUTCFullYear() + pad(x.getUTCMonth() + 1) + pad(x.getUTCDate()) + 'T' + pad(x.getUTCHours()) + pad(x.getUTCMinutes()) + '00Z'; };
+    var url = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+      + '&text=' + encodeURIComponent('মিটিং অনুরোধ: ' + d.topic + ' — মিজানুর রহমান')
+      + '&dates=' + fmt(d.startUtc) + '/' + fmt(d.startUtc + d.duration * 60000)
+      + '&details=' + encodeURIComponent(messageText(d) + '\n\n(WhatsApp-এ নিশ্চিতকরণ পেলেই মিটিং চূড়ান্ত হবে।)');
+    msg.textContent = 'Google Calendar খুলছে — নিশ্চিতকরণ পাওয়ার পর সেভ করে রাখুন।';
+    window.open(url, '_blank', 'noopener');
+  });
+})();
 </script>
 </body>
 </html>
