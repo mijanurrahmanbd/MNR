@@ -253,6 +253,31 @@ header{box-shadow:0 10px 30px rgba(0,0,0,.22);border-bottom:1px solid rgba(232,1
 .meeting-step:nth-child(4){background:rgba(91,141,239,.18);border-color:rgba(91,141,239,.55)}
 .chips .chip:nth-child(odd){background:#f1ebff;color:#4a32a3;border-color:#ddd0ff}
 .chips .chip:nth-child(even){background:#fff3d6;color:#7a5206;border-color:#ecd9a8}
+
+/* Section background colours — every section its own colour, none white */
+section{padding:78px 0 72px}
+.sec-head p{color:#3f435c}
+#snapshot{background:linear-gradient(160deg,#e9e2ff,#cfc0ff)}
+#services{background:linear-gradient(160deg,#ffeec4,#ffd98a)}
+#process{background:linear-gradient(160deg,#ffe0ec,#ffb9d2)}
+#engage{background:linear-gradient(160deg,#d9e8ff,#a9c8ff)}
+#work{background:linear-gradient(160deg,#ffe6cc,#ffc79a)}
+#insights{background:linear-gradient(160deg,#d6f1ff,#a3dcff)}
+#about{background:linear-gradient(160deg,#f4dcff,#dfaefc)}
+#journey{background:linear-gradient(160deg,#e0e7ff,#b9c6ff)}
+#journey .timeline{border-left-color:rgba(74,50,163,.45)}
+#journey .t-item p{color:#3f435c}
+#journey .t-item::before{border-color:#c9d4ff}
+#english{background:linear-gradient(160deg,#ffd9f2,#ffa8e0)}
+#faq{background:linear-gradient(160deg,#fff3b8,#ffe27a)}
+#meeting{background:linear-gradient(160deg,#3a2a72,#171d42)}
+#meeting .sec-head h2{color:#fff}
+#meeting .sec-head .tag{color:var(--gold2)}
+#meeting .sec-head p{color:#dfe2fb}
+main>.wrap{max-width:none;background:linear-gradient(160deg,#ffd9a8,#ffb877);padding:8px 22px 26px}
+main>.wrap .contact{max-width:1140px;margin:64px auto 72px}
+@media(max-width:700px){section{padding:56px 0 52px}main>.wrap .contact{margin:44px auto 52px;padding:40px 22px}}
+@media print{section,main>.wrap{background:#fff!important}}
 </style>
 </head>
 <body>
