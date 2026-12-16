@@ -1,18 +1,27 @@
-# মিজানুর রহমান — পোর্টফোলিও ওয়েবসাইট
+# Mijanur Rahman (মিজানুর রহমান) — Portfolio
 
-Mijanur Rahman's personal portfolio website (Bengali, with English identity lines).
+Personal portfolio website of **Mijanur Rahman** (Bengali, with English identity lines).
 
-Live: https://mijanurrahmanbd.github.io/MNR/
+**Live:** https://mijanurrahmanbd.github.io/MNR/
+**CV:** https://mijanurrahmanbd.github.io/MNR/cv.html
 
-- Saudi company formation expert (MISA investment license + CR) at Invesecurity
-- Hafez of the Quran; Honours student, Tongi Government College; Fazil 2nd year, Madrasa-e-Alia Dhaka
+- Licensing Operations Officer at Invesecurity (since June 2026)
+- Saudi company formation: parent company → MISA investment license → Commercial Registration (CR)
+- Assisted 200 clients; digital marketing; languages: Bengali, English, Arabic
+- Hafez of the Quran; Honours 3rd year, National University; Fazil 3rd year, Islamic Arabic University
 - Founder of MNR Faith & Facts and MNR Arts
-- Assisted 200 clients; digital marketing skill; languages: Bangla, English, Arabic
-- Contact: WhatsApp 01791341909, email isbimijan26@gmail.com
-- CV: `cv.html` (downloadable PDF embedded) and local `Mijanur-Rahman-CV.pdf`
+- Contact: WhatsApp 01791341909 · Email isbimijan26@gmail.com
 
-Sections: hero with portrait, trust strip, services, MISA→CR process,
-selected work, about/values, journey timeline, FAQ, contact (WhatsApp/email/LinkedIn), CV download.
+## Profiles
+
+- LinkedIn: https://www.linkedin.com/in/mijanur-rahman-656762444/
+- MNR Faith & Facts — Facebook: https://www.facebook.com/profile.php?id=61597422367207 · YouTube: https://www.youtube.com/@MNRFaithFacts · Instagram: https://www.instagram.com/mnrfaithfacts/ · TikTok: https://www.tiktok.com/@mdmizanurrahman339
+- MNR Arts — Facebook: https://www.facebook.com/profile.php?id=61597453538067 · YouTube: https://www.youtube.com/@MNRArtsBD · Instagram: https://www.instagram.com/mnrartsbd/
+
+## SEO
+
+Canonical URL, Open Graph/Twitter cards, Person/ProfilePage structured data,
+`sitemap.xml`, `robots.txt`, `favicon.svg` and `site.webmanifest` are included.
 
 ## Run locally
 
