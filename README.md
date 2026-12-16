@@ -1,10 +1,15 @@
 # মিজানুর রহমান — পোর্টফোলিও ওয়েবসাইট
 
-Mijanur Rahman's personal portfolio website (Bengali).
+Mijanur Rahman's personal portfolio website (Bengali, with English identity lines).
+
+Live: https://mijanurrahmanbd.github.io/MNR/
 
 - Saudi company formation expert (MISA investment license + CR) at Invesecurity
-- Hafez of the Quran
+- Hafez of the Quran; Honours student, Tongi Government College; Fazil 2nd year, Madrasa-e-Alia Dhaka
 - Founder of MNR Faith & Facts and MNR Arts
+
+Sections: hero with portrait, trust strip, services, MISA→CR process,
+selected work, about/values, journey timeline, FAQ, contact (LinkedIn).
 
 ## Run locally
 
@@ -18,6 +23,4 @@ Then visit http://localhost:8000
 
 ## Publish with GitHub Pages
 
-1. Push this repository to GitHub.
-2. Repository → Settings → Pages → Source: **Deploy from a branch** → `main` / root.
-3. The site will be live at `https://<username>.github.io/<repository>/`.
+Repository → Settings → Pages → Source: **Deploy from a branch** → `main` / root.
