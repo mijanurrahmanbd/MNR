@@ -136,6 +136,31 @@ footer a:hover{color:var(--gold2)}
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
 .reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}.btn{transition:none}}
+
+/* CEO/management portfolio additions */
+.snapshot-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:start}
+@media(max-width:860px){.snapshot-grid{grid-template-columns:1fr}}
+.kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:20px}
+.kpi{background:linear-gradient(150deg,var(--navy),var(--navy2));color:#fff;border-radius:16px;padding:18px;text-align:center}
+.kpi b{display:block;color:var(--gold2);font-family:'Noto Serif Bengali',serif;font-size:1.45rem;line-height:1.2}
+.kpi span{font-size:.9rem;color:#d5d8f5}
+.check-list{list-style:none}.check-list li{padding:8px 0 8px 28px;position:relative;border-top:1px dashed var(--line)}
+.check-list li:first-child{border-top:none}.check-list li::before{content:"✓";position:absolute;left:2px;color:var(--purple);font-weight:800}
+.engage-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.builder{background:linear-gradient(150deg,var(--navy),#2a2060);color:#fff;border-radius:24px;padding:34px;margin-top:26px}
+.builder h3{font-size:1.45rem}.builder p{color:#dfe2fb;margin:8px 0 20px}
+.builder-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.field label{display:block;font-weight:600;margin-bottom:7px;color:var(--gold2)}
+.field select,.field input{width:100%;min-height:48px;border-radius:12px;border:1px solid rgba(255,255,255,.35);padding:11px 13px;font:inherit;background:#fff;color:var(--ink)}
+.builder .btn{margin-top:20px;border:none;cursor:pointer;font:inherit}
+.readiness{margin-top:22px;background:rgba(255,255,255,.07);border:1px solid rgba(232,182,76,.45);border-radius:16px;padding:18px}
+.readiness label{display:flex;gap:10px;align-items:flex-start;padding:7px 0;cursor:pointer}
+.readiness input{width:20px;height:20px;margin-top:4px;accent-color:var(--gold)}
+#readyMsg{font-weight:700;color:var(--gold2);margin-top:10px}
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.english{background:#fff;border:1px solid var(--line);border-radius:24px;padding:38px;box-shadow:var(--shadow)}
+.english h2{font-family:Georgia,serif}.english p{color:var(--muted);margin-top:12px}
+.lang-note{background:#f1ebff;border:1px solid #ddd0ff;border-radius:14px;padding:14px 18px;margin-top:18px;color:#4a32a3}
 @media print{header,.mobile-bar,.cta{display:none}body{background:#fff}.hero{background:#fff;color:#000;padding:24px 0}.hero p.lead,.hero .en{color:#333}section{padding:28px 0}}
 </style>
 </head>
@@ -146,7 +171,11 @@ footer a:hover{color:var(--gold2)}
     <a class="brand" href="#top" aria-label="মিজানুর রহমান — হোম"><span class="mark" aria-hidden="true">MR</span> মিজানুর রহমান</a>
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">মেনু</button>
     <nav id="mainNav" aria-label="প্রধান মেনু">
+      <a href="#snapshot">এক নজরে</a>
       <a href="#services">সেবা</a>
+      <a href="#engage">শুরু করুন</a>
+      <a href="#insights">রিসোর্স</a>
+      <a href="#english" lang="en">EN Summary</a>
       <a href="#work">কাজ</a>
       <a href="#about">পরিচিতি</a>
       <a href="#journey">যাত্রা</a>
@@ -195,6 +224,49 @@ footer a:hover{color:var(--gold2)}
     <div class="trust-item"><b>হাফেজে কুরআন</b><span>দ্বীনি শিক্ষা আমার জীবনের ভিত্তি</span></div>
   </div>
 </div>
+
+
+<section id="snapshot">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">Executive Snapshot · এক নজরে</span>
+      <h2>একজন মানুষ, তিনটি স্পষ্ট ভূমিকা</h2>
+      <p>CEO ও management পোর্টফোলিওর মতো এখানে প্রথমেই পরিষ্কার: আমি কে, কাদের সাহায্য করি, আর কোন ফলাফলের দিকে কাজ করি। মূল ভাষা বাংলা; MISA, CR, Digital Marketing-এর মতো পেশাগত শব্দ English-এ রাখা হয়েছে, যাতে সৌদি ও আন্তর্জাতিক প্রসঙ্গে মিলিয়ে বুঝতে সহজ হয়।</p></div>
+    <div class="grid" style="margin-bottom:22px" aria-label="Start here">
+      <a class="card reveal" href="#engage"><b>০১ · সৌদি কোম্পানি খুলতে চাই</b><p style="color:var(--muted)">MISA + CR — প্রস্তুতি যাচাই করে WhatsApp মেসেজ তৈরি করুন।</p></a>
+      <a class="card reveal" href="#services"><b>০২ · Digital Marketing দরকার</b><p style="color:var(--muted)">বাংলা কনটেন্ট ও সোশ্যাল মিডিয়া প্রচারে সহযোগিতা।</p></a>
+      <a class="card reveal" href="#insights"><b>০৩ · MNR কনটেন্ট দেখতে চাই</b><p style="color:var(--muted)">ইতিহাস, চলতি ঘটনা ও সত্য যাচাই — ভিডিও ও রিসোর্স।</p></a>
+    </div>
+    <div class="snapshot-grid">
+      <div class="card reveal">
+        <h3>কাদের জন্য আমি কাজ করি</h3>
+        <ul class="check-list">
+          <li><b>বাংলাদেশি উদ্যোক্তা</b> — যারা সৌদি আরবে বৈধভাবে কোম্পানি খুলতে চান</li>
+          <li><b>প্রবাসী ও ব্যবসায়ী</b> — যাদের MISA লাইসেন্স, CR ও পরবর্তী ধাপে পরিষ্কার গাইডলাইন দরকার</li>
+          <li><b>ব্র্যান্ড ও ক্রিয়েটর</b> — যারা বাংলা কনটেন্ট ও Digital Marketing দিয়ে দর্শকের কাছে পৌঁছাতে চান</li>
+          <li><b>শিক্ষার্থী ও পাঠক</b> — যারা ইতিহাস, চলতি ঘটনা ও ইসলামি বিষয় প্রমাণসহ সহজ বাংলায় জানতে চান</li>
+        </ul>
+        <div class="kpi-grid" aria-label="সংখ্যায় পরিচিতি">
+          <div class="kpi"><b>২০০</b><span>ক্লায়েন্টকে সহায়তা</span></div>
+          <div class="kpi"><b>MISA + CR</b><span>মূল বিশেষায়ন</span></div>
+          <div class="kpi"><b>৩ ভাষা</b><span>বাংলা · English · আরবি</span></div>
+          <div class="kpi"><b>২ প্ল্যাটফর্ম</b><span>MNR Faith &amp; Facts · MNR Arts</span></div>
+        </div>
+      </div>
+      <div class="card reveal">
+        <h3>আমার কাজের নীতি</h3>
+        <ul class="check-list">
+          <li><b>আগে স্পষ্টতা:</b> খরচ, ধাপ ও শর্ত শুরুতেই পরিষ্কার করা</li>
+          <li><b>প্রমাণভিত্তিক:</b> কনটেন্টে উৎস উল্লেখ ও তথ্য যাচাই</li>
+          <li><b>অবাস্তব প্রতিশ্রুতি নয়:</b> চূড়ান্ত অনুমোদন কর্তৃপক্ষের হাতে — এটা আগেই জানানো</li>
+          <li><b>আমানতদারি:</b> ক্লায়েন্টের তথ্য ও নথি যত্নে রাখা</li>
+          <li><b>ধারাবাহিক যোগাযোগ:</b> কোন ধাপে আছেন, এরপর কী — জানিয়ে এগোনো</li>
+        </ul>
+        <p class="lang-note"><b>বর্তমানে (Now):</b> Invesecurity-তে সৌদি কোম্পানি গঠনে ক্লায়েন্ট সহায়তা, পাশাপাশি MNR Faith &amp; Facts-এর নতুন এক্সপ্লেইনার ভিডিও ও পড়াশোনা।</p>
+        <p class="lang-note"><b>ভাষা:</b> এই সাইটের মূল ভাষা <b>বাংলা</b>। আন্তর্জাতিক পাঠকের জন্য নিচে <a href="#english"><b>English Executive Summary</b></a> আছে।</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section id="services">
   <div class="wrap">
@@ -257,6 +329,51 @@ footer a:hover{color:var(--gold2)}
   </div>
 </section>
 
+
+<section id="engage">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">Ways to Work · কীভাবে শুরু করবেন</span>
+      <h2>কাজ শুরুর তিনটি পথ</h2>
+      <p>শীর্ষ consultant ও CEO পোর্টফোলিওতে যেমন engagement model পরিষ্কার থাকে, এখানেও তাই — আপনার প্রয়োজন অনুযায়ী পথ বেছে নিন। মূল্য ও সময়সীমা আপনার কার্যক্রম ও নথির অবস্থা দেখে আলোচনায় ঠিক হবে; আগেই লুকানো শর্ত নয়।</p></div>
+    <div class="engage-grid">
+      <article class="card service reveal"><span class="num">পথ ০১</span><h3>প্রাথমিক আলোচনা</h3>
+        <p>সৌদিতে কোম্পানি খোলা আপনার জন্য উপযুক্ত কি না, কোন কার্যক্রমে কী লাগতে পারে — প্রথমে বুঝে নিন।</p>
+        <ul><li>কার্যক্রম ও মালিকানা কাঠামো নিয়ে ধারণা</li><li>প্রয়োজনীয় নথির প্রাথমিক তালিকা</li><li>পরবর্তী ধাপের রোডম্যাপ</li></ul></article>
+      <article class="card service reveal"><span class="num">পথ ০২</span><h3>সম্পূর্ণ সহায়তা</h3>
+        <p>MISA লাইসেন্স থেকে CR ও পরবর্তী সরকারি ফাইল পর্যন্ত ধাপে ধাপে সঙ্গে থাকা।</p>
+        <ul><li>নথি প্রস্তুতি ও আবেদনে সহায়তা</li><li>প্রতিটি ধাপে অগ্রগতি জানানো</li><li>CR-পরবর্তী করণীয় বুঝিয়ে দেওয়া</li></ul></article>
+      <article class="card service reveal"><span class="num">পথ ০৩</span><h3>কনটেন্ট ও মার্কেটিং</h3>
+        <p>বাংলা এক্সপ্লেইনার কনটেন্ট, সোশ্যাল মিডিয়া ও Digital Marketing নিয়ে সহযোগিতা।</p>
+        <ul><li>বিষয় নির্বাচন ও স্ক্রিপ্ট পরিকল্পনা</li><li>ভিডিও কনটেন্ট ও প্রচার কৌশল</li><li>Facebook · YouTube · Instagram · TikTok</li></ul></article>
+    </div>
+
+    <div class="builder reveal" id="builder">
+      <h3>WhatsApp মেসেজ তৈরি করুন</h3>
+      <p>নিচের তথ্য বেছে নিলে একটি গোছানো মেসেজ তৈরি হবে — বোতামে চাপ দিলেই WhatsApp-এ পাঠাতে পারবেন। এতে প্রথম উত্তরেই সঠিক দিকনির্দেশনা দেওয়া সহজ হবে।</p>
+      <div class="builder-grid">
+        <div class="field"><label for="fService">কোন বিষয়ে সাহায্য চান?</label>
+          <select id="fService"><option>সৌদি কোম্পানি গঠন (MISA + CR)</option><option>Digital Marketing</option><option>বাংলা কনটেন্ট সহযোগিতা</option><option>অন্যান্য</option></select></div>
+        <div class="field"><label for="fActivity">প্রস্তাবিত ব্যবসায়িক কার্যক্রম</label>
+          <input id="fActivity" type="text" placeholder="যেমন: কনস্ট্রাকশন / ট্রেডিং / আইটি"></div>
+        <div class="field"><label for="fLicense">বাংলাদেশে ট্রেড লাইসেন্স/কোম্পানি আছে?</label>
+          <select id="fLicense"><option>আছে</option><option>নেই</option><option>নিশ্চিত নই</option></select></div>
+        <div class="field"><label for="fSaudi">সৌদিতে পার্টনার/ইকামা অবস্থা</label>
+          <select id="fSaudi"><option>পার্টনার আছে</option><option>ইকামা আছে</option><option>কোনোটিই নেই</option><option>আলোচনা করে জানাব</option></select></div>
+      </div>
+      <div class="readiness">
+        <b>প্রস্তুতি যাচাই (Readiness Checklist)</b>
+        <label><input type="checkbox" class="ready"> ব্যবসার কার্যক্রম ঠিক করেছি</label>
+        <label><input type="checkbox" class="ready"> বাংলাদেশি নথি (ট্রেড লাইসেন্স/কোম্পানির কাগজ) হাতে আছে বা জোগাড় করতে পারব</label>
+        <label><input type="checkbox" class="ready"> বাজেট ও সময় নিয়ে প্রাথমিক ধারণা আছে</label>
+        <label><input type="checkbox" class="ready"> সৌদিতে পার্টনার/ইকামার অবস্থা জানাতে পারব</label>
+        <div id="readyMsg" aria-live="polite">০/৪ প্রস্তুত — যত বেশি টিক, আলোচনা তত ফলপ্রসূ হবে।</div>
+      </div>
+      <p style="margin-top:16px;color:#dfe2fb"><b>নিরাপত্তা:</b> প্রথম মেসেজে পাসওয়ার্ড, OTP বা ব্যাংক তথ্য কখনো পাঠাবেন না। নথি পাঠানোর আগে কী পাঠাচ্ছেন, নিশ্চিত হয়ে নিন।</p>
+      <button class="btn btn-gold" id="waBuild" type="button">গোছানো মেসেজ WhatsApp-এ পাঠান</button>
+    </div>
+  </div>
+</section>
+
 <section id="work">
   <div class="wrap">
     <div class="sec-head reveal"><span class="tag">Selected Work · নির্বাচিত কাজ</span>
@@ -290,6 +407,29 @@ footer a:hover{color:var(--gold2)}
           <a class="pill" href="#services">সেবার বিবরণ</a>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+
+<section id="insights">
+  <div class="wrap">
+    <div class="sec-head reveal"><span class="tag">Insights &amp; Resources · জ্ঞান ও রিসোর্স</span>
+      <h2>শেখা ও যাচাইয়ের ঠিকানা</h2>
+      <p>শীর্ষ নেতাদের পোর্টফোলিওতে শুধু সেবা নয়, চিন্তা ও জ্ঞান ভাগ করে নেওয়ার জায়গাও থাকে। আমার ক্ষেত্রে সেটা MNR Faith &amp; Facts — ইতিহাস, চলতি ঘটনা আর সত্য যাচাই।</p></div>
+    <div class="insight-grid">
+      <article class="card service reveal"><span class="num">ইতিহাস</span><h3>ইতিহাসের ব্যাখ্যা</h3>
+        <p>শহিদ বুদ্ধিজীবী দিবসসহ বাংলাদেশের ইতিহাসের গুরুত্বপূর্ণ ঘটনা প্রমাণসহ সহজ বাংলায়।</p>
+        <div class="links" style="margin-top:16px"><a class="pill" href="https://www.youtube.com/@MNRFaithFacts" target="_blank" rel="noopener">ভিডিও দেখুন</a></div></article>
+      <article class="card service reveal"><span class="num">চলতি ঘটনা</span><h3>সমসাময়িক বিশ্লেষণ</h3>
+        <p>ইউপি নির্বাচনের মতো চলতি বিষয় — নিয়ম, ইতিহাস ও প্রভাব একসঙ্গে বুঝিয়ে দেওয়া।</p>
+        <div class="links" style="margin-top:16px"><a class="pill" href="https://youtu.be/1SU1Gwy1-Cw" target="_blank" rel="noopener">ইউপি নির্বাচন ভিডিও</a></div></article>
+      <article class="card service reveal"><span class="num">সত্য যাচাই</span><h3>ভাইরাল দাবির যাচাই</h3>
+        <p>সোশ্যাল মিডিয়ায় ছড়ানো দাবি উৎস মিলিয়ে যাচাই — গুজব নয়, প্রমাণ।</p>
+        <div class="links" style="margin-top:16px"><a class="pill" href="https://www.facebook.com/profile.php?id=61597422367207" target="_blank" rel="noopener">Facebook পেজ</a></div></article>
+      <article class="card service reveal"><span class="num">সহযোগিতা</span><h3>আলোচনা ও সহযোগিতা</h3>
+        <p>সৌদি ব্যবসা, Digital Marketing বা বাংলা কনটেন্ট নিয়ে আলোচনা, সাক্ষাৎকার ও সহযোগিতার প্রস্তাবের জন্য যোগাযোগ করুন।</p>
+        <div class="links" style="margin-top:16px"><a class="pill" href="#contact">যোগাযোগ করুন</a></div></article>
     </div>
   </div>
 </section>
@@ -358,6 +498,21 @@ footer a:hover{color:var(--gold2)}
   </div>
 </section>
 
+
+<section id="english" lang="en">
+  <div class="wrap">
+    <div class="english reveal">
+      <span class="tag" style="color:var(--purple);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:.92rem">English Executive Summary</span>
+      <h2>Mijanur Rahman — at a glance</h2>
+      <p><b>Saudi Company Formation Expert at Invesecurity</b> (since June 2026), helping entrepreneurs with the <b>MISA investment license</b> and <b>Commercial Registration (CR)</b> process in Saudi Arabia. He reports assisting <b>200 clients</b> with company formation.</p>
+      <p>Alongside his professional role, he is the founder of <b>MNR Faith &amp; Facts</b>, a Bengali explainer platform covering history, current events and fact-checking, and <b>MNR Arts</b> for Bengali songs and short films. He also works in <b>digital marketing</b> and social-media content.</p>
+      <p>A <b>Hafez of the Quran</b>, he is studying for an Honours degree at Tongi Government College and Fazil (2nd year) at Madrasa-e-Alia, Dhaka. Languages: <b>Bengali, English and Arabic</b>. Based in Bhola, Bangladesh.</p>
+      <p><b>Contact:</b> WhatsApp <a href="https://wa.me/8801791341909" target="_blank" rel="noopener"><b>01791341909</b></a> · Email <a href="mailto:isbimijan26@gmail.com"><b>isbimijan26@gmail.com</b></a> · <a href="https://www.linkedin.com/in/mijanur-rahman-656762444/" target="_blank" rel="noopener"><b>LinkedIn</b></a> · <a href="cv.html"><b>Download CV (PDF)</b></a></p>
+      <p style="font-size:.95rem">Note: Final license and registration approvals rest with the relevant Saudi authorities. This portfolio is not legal or tax advice.</p>
+    </div>
+  </div>
+</section>
+
 <section id="faq" class="faq">
   <div class="wrap">
     <div class="sec-head reveal"><span class="tag">FAQ · সাধারণ জিজ্ঞাসা</span><h2>যেসব প্রশ্ন প্রায়ই আসে</h2></div>
@@ -396,6 +551,7 @@ footer a:hover{color:var(--gold2)}
 
 <footer>
   <div class="wrap">
+    এই পেজের লিংকগুলোই আমার অফিসিয়াল লিংক — অন্য কোথাও একই নামে কেউ টাকা চাইলে আগে WhatsApp-এ যাচাই করুন।<br>
     © <span id="year"></span> <span class="gold">মিজানুর রহমান</span> · MNR — মানবতা, ন্যায়, রহমত
     <nav aria-label="সোশ্যাল লিংক">
       <a href="https://wa.me/8801791341909" target="_blank" rel="noopener">WhatsApp</a>
@@ -416,6 +572,21 @@ footer a:hover{color:var(--gold2)}
 </div>
 
 <script>
+
+var readyBoxes=document.querySelectorAll('.ready');
+function updateReady(){var n=0;readyBoxes.forEach(function(b){if(b.checked)n++;});
+var bn=['০','১','২','৩','৪'];
+document.getElementById('readyMsg').textContent=bn[n]+'/৪ প্রস্তুত'+(n===4?' — মাশাআল্লাহ, আপনি আলোচনার জন্য পুরোপুরি প্রস্তুত।':' — যত বেশি টিক, আলোচনা তত ফলপ্রসূ হবে।');}
+readyBoxes.forEach(function(b){b.addEventListener('change',updateReady);});
+document.getElementById('waBuild').addEventListener('click',function(){
+var msg='আসসালামু আলাইকুম, আমি আপনার পোর্টফোলিও থেকে লিখছি।\n'
++'বিষয়: '+document.getElementById('fService').value+'\n'
++'প্রস্তাবিত কার্যক্রম: '+(document.getElementById('fActivity').value||'আলোচনায় জানাব')+'\n'
++'বাংলাদেশে ট্রেড লাইসেন্স/কোম্পানি: '+document.getElementById('fLicense').value+'\n'
++'সৌদিতে পার্টনার/ইকামা: '+document.getElementById('fSaudi').value;
+window.open('https://wa.me/8801791341909?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+
 document.getElementById('year').textContent = new Date().getFullYear();
 var menuBtn = document.getElementById('menuBtn');
 var mainNav = document.getElementById('mainNav');
